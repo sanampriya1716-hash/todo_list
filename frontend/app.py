@@ -4,7 +4,7 @@ import requests
 from datetime import date
 
 # FastAPI URL
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://todo-list-1-k3qh.onrender.com"
 
 # Page Configuration
 st.set_page_config(
